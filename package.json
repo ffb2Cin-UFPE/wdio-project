@@ -20,8 +20,11 @@
     "@babel/register": "^7.17.7",
     "@serenity-js/assertions": "^2.24.0",
     "@serenity-js/core": "^2.24.0",
-    "@serenity-js/webdriverio": "^3.35.1",
+    "@serenity-js/cucumber": "^3.35.1",
+    "@serenity-js/serenity-bdd": "^2.24.0",
+    "@serenity-js/web": "^3.35.1",
     "@types/node": "^24.6.0",
+    "@wdio/allure-reporter": "^9.20.0",
     "@wdio/cli": "^9.20.0",
     "@wdio/local-runner": "^9.20.0",
     "@wdio/mocha-framework": "^9.20.0",
@@ -37,5 +40,9 @@
     "serenity:clean": "rimraf target",
     "wdio": "wdio run ./wdio.conf.ts",
     "serenity:report": "serenity-bdd run"
+  },
+  "dependencies": {
+    "@serenity-js/console-reporter": "^2.24.0",
+    "@serenity-js/webdriverio": "^3.35.1"
   }
 }

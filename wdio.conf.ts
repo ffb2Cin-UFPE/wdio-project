@@ -1,5 +1,8 @@
-import { WebdriverIOConfig } from '@serenity-js/webdriverio';
+import type { WebdriverIOConfig } from '@serenity-js/webdriverio'
+import { ConsoleReporter } from '@serenity-js/console-reporter'
 export const config: WebdriverIOConfig = {
+    
+
     //
     // ====================
     // Runner Configuration
@@ -105,7 +108,7 @@ export const config: WebdriverIOConfig = {
     // Services take over a specific job you don't want to take care of. They enhance
     // your test setup with almost no effort. Unlike plugins, they don't add new
     // commands. Instead, they hook themselves up into the test process.
-    services: ['vscode'],
+    
 
     // Framework you want to run your specs with.
     // The following are supported: Mocha, Jasmine, and Cucumber
