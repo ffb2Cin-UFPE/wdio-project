@@ -15,8 +15,8 @@
   "type": "commonjs",
   "main": "index.js",
   "devDependencies": {
-    "@babel/core": "^7.17.9",
-    "@babel/preset-env": "^7.16.11",
+    "@babel/core": "^7.28.4",
+    "@babel/preset-env": "^7.28.3",
     "@babel/register": "^7.17.7",
     "@wdio/cli": "^7.19.3",
     "@wdio/local-runner": "^7.19.3",
