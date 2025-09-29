@@ -1,13 +1,25 @@
 {
   "compilerOptions": {
-    "target": "ES2019",
-    "module": "commonjs",
-    "strict": true,
+    "target": "ES2022",
+    "module": "CommonJS",
+    "moduleResolution": "Node",
+    "types": [
+      "node",
+      "@wdio/globals/types",
+      "@wdio/mocha-framework",
+      "@serenity-js/core",
+      "@serenity-js/webdriverio"
+    ],
     "esModuleInterop": true,
-    "moduleResolution": "node",
+    "strict": true,
+    "skipLibCheck": true,
+    "forceConsistentCasingInFileNames": true,
     "resolveJsonModule": true,
-    "outDir": "./dist",
-    "types": ["node", "webdriverio/async", "@serenity-js/webdriverio"]
+    "outDir": "./dist"
   },
-  "include": ["./**/*.ts"]
+  "include": [
+    "src/**/*.ts",
+    "test/**/*.ts",
+    "wdio.conf.ts"
+  ]
 }

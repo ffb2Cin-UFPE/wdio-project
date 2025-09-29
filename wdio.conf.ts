@@ -1,4 +1,4 @@
-import type { WebdriverIOConfig } from '@serenity-js/webdriverio'
+import { WebdriverIOConfig } from '@serenity-js/webdriverio';
 export const config: WebdriverIOConfig = {
     //
     // ====================
