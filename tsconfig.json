@@ -1,24 +1,13 @@
 {
   "compilerOptions": {
-    "moduleResolution": "node",
-    "module": "ESNext",
-    "target": "es2022",
-    "lib": ["es2022", "dom"],
-    "types": [
-      "node",
-      "@wdio/globals/types",
-      "expect-webdriverio",
-      "wdio-vscode-service"
-    ],
-    "skipLibCheck": true,
-    "noEmit": true,
-    "allowImportingTsExtensions": true,
-    "resolveJsonModule": true,
-    "isolatedModules": true,
+    "target": "ES2019",
+    "module": "commonjs",
     "strict": true,
-    "noUnusedLocals": true,
-    "noUnusedParameters": true,
-    "noFallthroughCasesInSwitch": true
+    "esModuleInterop": true,
+    "moduleResolution": "node",
+    "resolveJsonModule": true,
+    "outDir": "./dist",
+    "types": ["node", "webdriverio/async", "@serenity-js/webdriverio"]
   },
-  "include": ["test", "wdio.conf.ts"]
+  "include": ["./**/*.ts"]
 }
