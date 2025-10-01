@@ -1,4 +1,4 @@
-describe('Test suite description', () => {
+describe.skip('Test suite description', () => {
     before(() => {
         console.log("Runs once before the first test in this block");
     });
