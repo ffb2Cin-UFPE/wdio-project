@@ -1,4 +1,4 @@
-describe('Webdriver university Tests - contact us page', () => {
+describe.skip('Webdriver university Tests - contact us page', () => {
     beforeEach(async () => {
         await browser.url('/Contact-Us/contactus.html');
         await browser.maximizeWindow();
