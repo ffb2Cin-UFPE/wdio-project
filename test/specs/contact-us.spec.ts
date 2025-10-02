@@ -1,15 +1,14 @@
 describe('Webdriver university Tests - contact us page', () => {
     beforeEach(async () => {
+        await browser.url('/Contact-Us/contactus.html');
         await browser.maximizeWindow();
-        await browser.pause(5000);
+        console.log(`>>Browser Object: ${JSON.stringify(browser)}`);
     });
     //Positive scenario 
     /**
     * [await] word needs to be implemented with [async] before the function declaration to transform the function returns in a Promise 
     */
     it('Valid submission  - submit all information', async () => {
-        await browser.url('/Contact-Us/contactus.html');
-
         //Browser actions constantsBrowser actions constan
         const firstName = await $('//*[@name="first_name"]');
         const lastName = await $('//*[@name="last_name"]');
@@ -29,18 +28,21 @@ describe('Webdriver university Tests - contact us page', () => {
 
     });
 
-    it.skip('invalid submission - dont submit all information', () => {
-        //first name
-        //last name
-        //message
-        //submit button
-    });
-
     //Negative scenario
-    it.skip('Invalid submission - don`t submit all information ', () => {
-        //First name
-        //Last name
-        //Coments
-        //Submit action     
+    it('Invalid submission - don`t submit all information ', async () => {
+        //Browser actions constantsBrowser actions constan
+        const firstName = await $('//*[@name="first_name"]');
+        const lastName = await $('//*[@name="last_name"]');
+        const messageComment = await $('//*[@name="message"]')
+        const submitButton = await $('//input[@value="SUBMIT"]')
+        
+        //Setting browser actions
+        await firstName.setValue("Mary");
+        await lastName.setValue("Inside");
+        await messageComment.setValue('webdriverio test using webdriver university');
+        await submitButton.click();
+        await browser.pause(5000);
+        const unsuccessfulSubmissionMessage = $('body');
+        await expect(unsuccessfulSubmissionMessage).toHaveText('Error: all fields are required\nError: Invalid email address');
     });
 });

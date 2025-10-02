@@ -1,0 +1,35 @@
+{
+    "sessionId": "7a182d440d9f8949372b6cd3f0b92e3d",
+    "capabilities": {
+        "acceptInsecureCerts": true,
+        "browserName": "chrome",
+        "browserVersion": "141.0.7390.55",
+        "chrome": {
+            "chromedriverVersion": "141.0.7390.55 (19b03d047e60247dc10e929d877c42c3dffbdf97-refs/branch-heads/7390@{#2014})",
+            "userDataDir": "/var/folders/x1/grz31yz97h16r0ms7nz7v07m0000gn/T/.org.chromium.Chromium.CzGNbP"
+        },
+        "fedcm:accounts": true,
+        "goog:chromeOptions": {
+            "debuggerAddress": "localhost:52040"
+        },
+        "networkConnectionEnabled": false,
+        "pageLoadStrategy": "normal",
+        "platformName": "mac",
+        "proxy": {},
+        "setWindowRect": true,
+        "strictFileInteractability": false,
+        "timeouts": {
+            "implicit": 0,
+            "pageLoad": 300000,
+            "script": 30000
+        },
+        "unhandledPromptBehavior": "ignore",
+        "webSocketUrl": "ws://localhost:52025/session/7a182d440d9f8949372b6cd3f0b92e3d",
+        "webauthn:extension:credBlob": true,
+        "webauthn:extension:largeBlob": true,
+        "webauthn:extension:minPinLength": true,
+        "webauthn:extension:prf": true,
+        "webauthn:virtualAuthenticators": true,
+        "wdio:driverPID": 21999
+    }
+}
