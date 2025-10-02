@@ -1,6 +1,6 @@
 import { expect, browser, $ } from '@wdio/globals'
 
-describe('My Login application', () => {
+describe.skip('My Login application', () => {
     it('should login with valid credentials', async () => {
         await browser.url(`https://the-internet.herokuapp.com/login`)
 

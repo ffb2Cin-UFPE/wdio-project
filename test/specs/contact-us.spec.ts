@@ -9,29 +9,35 @@ describe('Webdriver university Tests - contact us page', () => {
     */
     it('Valid submission  - submit all information', async () => {
         await browser.url('/Contact-Us/contactus.html');
-        //First name
+
+        //Browser actions constantsBrowser actions constan
         const firstName = await $('//*[@name="first_name"]');
-        //Last name
         const lastName = await $('//*[@name="last_name"]');
-        //Email address 
         const emailAddress = await $('//*[@name="email"]');
-        //Coments
         const messageComment = await $('//*[@name="message"]')
-        //Submit action 
-        const submitButton = await $('//*[@value="SUBMIT"]')
-
-
-        // To set a constant value
+        const submitButton = await $('//input[@value="SUBMIT"]')
+        
+        //Setting browser actions
         await firstName.setValue("Joe");
         await lastName.setValue("Inside");
         await emailAddress.setValue("joeinside@google.com");
         await messageComment.setValue('webdriverio test using webdriver university');
         await submitButton.click();
         await browser.pause(5000);
+        const successfulSubmissionHeader = $('#contact_reply > h1');
+        await expect(successfulSubmissionHeader).toHaveText('Thank You for your Message!');
 
     });
+
+    it.skip('invalid submission - dont submit all information', () => {
+        //first name
+        //last name
+        //message
+        //submit button
+    });
+
     //Negative scenario
-    it('Invalid submission - don`t submit all information ', () => {
+    it.skip('Invalid submission - don`t submit all information ', () => {
         //First name
         //Last name
         //Coments
