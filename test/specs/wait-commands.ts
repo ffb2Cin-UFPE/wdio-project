@@ -11,7 +11,7 @@ describe('wait commands - examples', () => {
         await clickMe_Button.click();
         await browser.pause(1500);
     });
-	
+
     it('waitForClickable', async() => {
         const clickMe_Button = await $('#button1');
         //await clickMe_Button.waitForClickable({timeout: 3000});
@@ -19,14 +19,27 @@ describe('wait commands - examples', () => {
         await clickMe_Button.click();
         await browser.pause(1500);
     });
-	
+
     it('waitForDisplayed', async() => {
         const clickMe_Button = await $('#button1');
         await clickMe_Button.waitForDisplayed();
     });
-	
-    it.only('waitForExist', async() => {
+    
+    it('waitForExist', async() => {
         const clickMe_Button = await $('#button1');
         await clickMe_Button.waitForExist();
+    });
+
+    it('waitUntil', async () => {
+        await browser.url("/Accordion/index.html");
+        //Creating a constant to wait the UI behavior
+        const loadingStatus_UI = await $('#text-appear-box');
+        await loadingStatus_UI.waitUntil(async function(){
+            return (await loadingStatus_UI.getText()) === 'LOADING COMPLETE.'
+        },
+        {
+            timeout: 15000,
+            timeoutMsg: 'expected text to be different after 15 seconds.'
+        })
     });
 });
