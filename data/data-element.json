@@ -1,0 +1,44 @@
+
+{
+    "sessionId": "9c355dcbe573ccf75b4b2038b50e2d08",
+    "elementId": "f.A251BF51928C6FBB2D138D96629706DD.d.FC2FD5EE1EA00A768C476C8621C2C627.e.17",
+    "element-6066-11e4-a52e-4f735466cecf": "f.A251BF51928C6FBB2D138D96629706DD.d.FC2FD5EE1EA00A768C476C8621C2C627.e.17",
+    "selector": "#contact_reply > h1",
+    "parent": {
+        "sessionId": "9c355dcbe573ccf75b4b2038b50e2d08",
+        "capabilities": {
+            "acceptInsecureCerts": true,
+            "browserName": "chrome",
+            "browserVersion": "141.0.7390.55",
+            "chrome": {
+                "chromedriverVersion": "141.0.7390.55 (19b03d047e60247dc10e929d877c42c3dffbdf97-refs/branch-heads/7390@{#2014})",
+                "userDataDir": "/var/folders/x1/grz31yz97h16r0ms7nz7v07m0000gn/T/.org.chromium.Chromium.84SUTd"
+            },
+            "fedcm:accounts": true,
+            "goog:chromeOptions": {
+                "debuggerAddress": "localhost:55346"
+            },
+            "networkConnectionEnabled": false,
+            "pageLoadStrategy": "normal",
+            "platformName": "mac",
+            "proxy": {},
+            "setWindowRect": true,
+            "strictFileInteractability": false,
+            "timeouts": {
+                "implicit": 0,
+                "pageLoad": 300000,
+                "script": 30000
+            },
+            "unhandledPromptBehavior": "ignore",
+            "webSocketUrl": "ws://localhost:55320/session/9c355dcbe573ccf75b4b2038b50e2d08",
+            "webauthn:extension:credBlob": true,
+            "webauthn:extension:largeBlob": true,
+            "webauthn:extension:minPinLength": true,
+            "webauthn:extension:prf": true,
+            "webauthn:virtualAuthenticators": true,
+            "wdio:driverPID": 35297
+        }
+    },
+    "isReactElement": false,
+    "isShadowElement": false
+}
