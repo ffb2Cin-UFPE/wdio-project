@@ -15,7 +15,7 @@ describe.skip('Webdriver university Tests - contact us page', () => {
         const emailAddress = await $('//*[@name="email"]');
         const messageComment = await $('//*[@name="message"]')
         const submitButton = await $('//input[@value="SUBMIT"]')
-        
+
         //Setting browser actions
         await firstName.setValue("Joe");
         await lastName.setValue("Inside");
@@ -25,6 +25,9 @@ describe.skip('Webdriver university Tests - contact us page', () => {
         await browser.pause(5000);
         const successfulSubmissionHeader = $('#contact_reply > h1');
         await expect(successfulSubmissionHeader).toHaveText('Thank You for your Message!');
+        //Jest Assertion:
+        //const successfulSubmissionHeader2 = await $('#contact_reply > h1').getText();
+        //expect(successfulSubmissionHeader2).toEqual('Thank You for your Message!555');
 
     });
 
@@ -35,7 +38,7 @@ describe.skip('Webdriver university Tests - contact us page', () => {
         const lastName = await $('//*[@name="last_name"]');
         const messageComment = await $('//*[@name="message"]')
         const submitButton = await $('//input[@value="SUBMIT"]')
-        
+
         //Setting browser actions
         await firstName.setValue("Mary");
         await lastName.setValue("Inside");
@@ -44,5 +47,6 @@ describe.skip('Webdriver university Tests - contact us page', () => {
         await browser.pause(5000);
         const unsuccessfulSubmissionMessage = $('body');
         await expect(unsuccessfulSubmissionMessage).toHaveText('Error: all fields are required\nError: Invalid email address');
+
     });
 });
