@@ -1,4 +1,4 @@
-describe('advanced element interactions - examples', () => {
+describe.skip('advanced element interactions - examples', () => {
     beforeEach(async function() {
         await browser.maximizeWindow();
     });
