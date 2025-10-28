@@ -16,6 +16,7 @@ gameOver = true;
 gameOver = "true"; //error!!
 
 // Type Inference
+
 let tvShow = "Olive Kitteridge";
 tvShow = "The Other Two";
 tvShow = false;
@@ -25,8 +26,8 @@ isFunny = true;
 isFunny = "asd";
 
 // the any type
-let thing: any = "hello"; //This is not a great idea!
-thing = 1;
+// This variable will be able to assume any different kind of types (strings, number, boolean, function() , method thing.toUpperCase())
+let thing: any = "hello"; //This is not a great idea!thing = 1;
 thing = false;
 thing();
 thing.toUpperCase();
