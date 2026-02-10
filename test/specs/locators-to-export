@@ -1,0 +1,28 @@
+export enum PageSelectors {
+  SELECTORS_PAG_HEADER = '[class*="ProductTileGallery"]',
+  SELECTORS_PAG_HEADER_LEARN_MORE = '[class*="ProductTileLinks_tileFooter"] a[aria-label*="Learn more"]',
+  SELECTORS_PAG_HEADER_BUY_LINKS = '[class*="ProductTileLinks_tileFooter"] a[aria-label*="Buy"]',
+  SELECTORS_PAG_HEADER_LEFT_PADDLENAV = '[data-analytics-gallery-interaction-type*="paddlenav"] [aria-label*="Previous"]',
+  SELECTORS_PAG_HEADER_RIGHT_PADDLENAV = '[data-analytics-gallery-interaction-type*="paddlenav"] [aria-label*="Next"]',
+  SELECTORS_PAG_HEADER_BLOCK_LINKS = '[class*="ProductTile_productTileHeader"] a',
+  SELECTORS_PAG_HEADER_HEADER = '[class*="ProductTile_productTileHeader"]',
+  SELECTORS_PAG_HEADER_STICKY_PADDLENAV = '[class*="stickyFooterPaddleNavContainer"] [data-analytics-gallery-interaction-type="paddlenav"]',
+  SELECTORS_PAG_HEADER_GALERY_CONTAINER = '[class*="StickyFooterGallery_scrollContainer"]',
+  SELECTORS_PAG_HEADER_COLOR_SWATCH_LIST = '[class*="ColorIndicator_colorindicator-items"]',
+  SELECTORS_PAG_HEADER_COLOR_SWATCH_EMPTY_LIST = '[class*="ProductTile_productTileSwatches"]',
+  SELECTORS_PAG_HEADER_COLOR_SWATCH_MORE_ITEM = '[class*="ColorIndicator_colorindicator-label"]',
+  SELECTORS_PAG_HEADER_SITCK_FOOTER_GALLERY_CONTAINER = '[class*="StickyFooterGallery_stickyFooterPaddleNavContainer"]',
+  SELECTORS_PAG_HEADER_TOUT_TABLE_ITEM_FOOTNOTE = '[class*="Footnote_footnote-numbered"]',
+  SELECTORS_PAG_HEADER_SOSUMI = '[class*="ac-gf-sosumi"]',
+}
+
+export class MainPage extends BasePage {
+  async open(viewport?: Viewport) {
+    const url = "/web/systems/feature/";
+    const selector = PageSelectors.SELECTORS_PAG_HEADER;
+    await this.openPage(url, selector, viewport);
+  }
+
+  getPageHeader() {
+    return this.getElement(PageSelectorss.SELECTORS_PAG_HEADER);
+  }
