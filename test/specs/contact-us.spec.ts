@@ -1,11 +1,11 @@
-describe.skip('webdriveruniversity - contact us page', () => {
+describe('webdriveruniversity - contact us page', () => {
     beforeEach(async () => {
         await browser.maximizeWindow();
         await browser.url('/Contact-Us/contactus.html');
         console.log(`>>Browser Object: ${JSON.stringify(browser)}`);
     });
 
-    it('valid submission - submit all information', async() => {
+    it('valid submission - submit all information', async () => {
         const firstName = await $('//*[@name="first_name"]');
         const lastName = await $('//*[@name="last_name"]');
         const emailAddress = await $('//*[@name="email"]');
@@ -22,13 +22,13 @@ describe.skip('webdriveruniversity - contact us page', () => {
         const successfulSubmissionHeader = $('#contact_reply > h1');
         console.log(`successfulSubmissionHeader Element: ` + JSON.stringify(await successfulSubmissionHeader));
         await expect(successfulSubmissionHeader).toHaveText('Thank You for your Message!');
-		
-		//Jest Assertion:
+
+        //Jest Assertion:
         //const successfulSubmissionHeader2 = await $('#contact_reply > h1').getText();
         //expect(successfulSubmissionHeader2).toEqual('Thank You for your Message!555');
     });
 
-    it('invalid submission - dont submit all information', async() => {
+    it.only('invalid submission - dont submit all information', async () => {
         const firstName = await $('//*[@name="first_name"]');
         await firstName.setValue("Sarah");
 

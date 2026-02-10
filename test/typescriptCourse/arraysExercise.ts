@@ -44,5 +44,5 @@ function getTotal(array: Product[]):string[]{
     return array.map
 }
 console.log(getTotal(arrayOfProducts[0]))
-
+//test
 

@@ -20,3 +20,7 @@ var board = [
     ["X", "O", "X"],
     ["X", "O", "X"],
 ];
+var AxysCordinates = [];
+AxysCordinates.push({ x: 10, y: 10 });
+console.log(AxysCordinates[0]);
+console.log(AxysCordinates.length);

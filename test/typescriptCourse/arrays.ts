@@ -30,3 +30,15 @@ const board: string[][] = [
   ["X", "O", "X"],
   ["X", "O", "X"],
 ];
+
+
+type Axys = {
+  x: number;
+  y: number;
+}
+
+
+const AxysCordinates: Axys []=[]
+AxysCordinates.push({x:10 , y:10});
+console.log(AxysCordinates[0]);
+console.log(AxysCordinates.length); 

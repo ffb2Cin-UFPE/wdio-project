@@ -27,7 +27,7 @@ describe('advanced element interactions - examples', () => {
         //await browser.pause(2000);
     });
 
-    it.only('dropdowns', async () => {
+    it('dropdowns', async () => {
         await browser.url("/Dropdown-Checkboxes-RadioButtons/index.html");
 
         //selectByAttribute
@@ -53,7 +53,7 @@ describe('advanced element interactions - examples', () => {
     });
 
     //State commands 
-    it('state commands', async () => {
+    it.only('state commands', async () => {
         await browser.url("/Dropdown-Checkboxes-RadioButtons/index.html");
 
         //isDisplayed: https://webdriver.io/docs/api/element/isDisplayed
@@ -83,7 +83,7 @@ describe('advanced element interactions - examples', () => {
         await elem.dragAndDrop(target);
         //await browser.pause(3000);
 
-        //double click
+        //double cliaitck
         const doubleClick_Button = await $('#double-click');
         await doubleClick_Button.doubleClick();
         //await browser.pause(3000);
